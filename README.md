@@ -56,9 +56,8 @@ conda install pytorch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0 pytorch-cuda=
 pip install -r requirements.txt
 ```
 
-Ensure that PyTorch, TorchVision, CUDA, and Detectron2 are compatible. See the [Detectron2 installation guide](https://detectron2.readthedocs.io/tutorials/install.html) for environment-specific build requirements.
-
-Run the commands below from the repository root.
+- Linux with Python ≥ 3.8 required
+- Ensure that the versions of PyTorch, TorchVision, and Detectron2 are compatible. For more information, refer to [pytorch.org](https://pytorch.org) and the [Detectron2 install guide](https://detectron2.readthedocs.io/tutorials/install.html).
 
 ## Pretrained weights
 
